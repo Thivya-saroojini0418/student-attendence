@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Attendance System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Student Attendance System</h1>
+            <p>Manage and track student attendance</p>
+        </header>
+
+        <!-- Add Student -->
+        <div class="card">
+            <h2>Add Student</h2>
+
+            <div class="form">
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter student name"
+                >
+
+                <input
+                    type="text"
+                    id="rollNumber"
+                    placeholder="Enter roll number"
+                >
+
+                <button onclick="addStudent()">
+                    Add Student
+                </button>
+            </div>
+        </div>
+
+        <!-- Attendance -->
+        <div class="card">
+
+            <div class="attendance-header">
+                <h2>Mark Attendance</h2>
+
+                <input
+                    type="date"
+                    id="attendanceDate"
+                >
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Roll Number</th>
+                            <th>Student Name</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                        <!-- Students will appear here -->
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <button class="save-btn" onclick="saveAttendance()">
+                Save Attendance
+            </button>
+
+        </div>
+
+        <!-- Report -->
+        <div class="card">
+
+            <h2>Attendance Report</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Roll Number</th>
+                            <th>Student Name</th>
+                            <th>Total Days</th>
+                            <th>Present</th>
+                            <th>Absent</th>
+                            <th>Percentage</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="reportTable">
+                        <!-- Report will appear here -->
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
